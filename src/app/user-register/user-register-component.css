@@ -1,0 +1,51 @@
+.register-container{
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  background:#f4f4f4;
+}
+
+.register-card{
+  background:white;
+  padding:30px;
+  width:350px;
+  border-radius:8px;
+  box-shadow:0 4px 12px rgba(0,0,0,0.1);
+}
+
+.register-card h2{
+  text-align:center;
+  margin-bottom:20px;
+}
+
+.form-group{
+  margin-bottom:15px;
+  display:flex;
+  flex-direction:column;
+}
+
+.form-group input{
+  padding:10px;
+  border:1px solid #ccc;
+  border-radius:5px;
+}
+
+button{
+  width:100%;
+  padding:10px;
+  background:darkslateblue;
+  border:none;
+  color:white;
+  border-radius:5px;
+  cursor:pointer;
+}
+
+button:hover{
+  background:darkslateblue;
+}
+
+.login-link{
+  margin-top:10px;
+  text-align:center;
+}
