@@ -10,6 +10,7 @@ import { FormsModule, NgForm } from '@angular/forms';
 export class UserRegisterComponent {
   @ViewChild('registerForm') registerForm!: NgForm;
 
+  
   user = {
     name: '',
     email: '',
